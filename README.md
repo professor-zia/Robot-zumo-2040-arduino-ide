@@ -17,6 +17,10 @@ How to Set It Up in Arduino IDE
 Install the RP2040 Board Core. In the Arduino IDE, add the Earle Philhower arduino-pico board manager URL in your preferences and install the Raspberry Pi Pico/RP2040 board package. When compiling and uploading, select Raspberry Pi Pico (or a generic RP2040 board) as your target board.
 
 https://learn.adafruit.com/using-raspberry-pi-pico-pico-2-with-arduino/rp2040-arduino-ide-setup
+
+https://github.com/earlephilhower/arduino-pico
+
+https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
     
 Install the Community Zumo 2040 Library. Because Pololu's official Zumo32U4 library only works with older AVR-based Zumo models, you will need the community-ported PololuZumo2040 library by Adam Green on GitHub. You can download it as a ZIP file and add it via Sketch > Include Library > Add .ZIP Library.
 
