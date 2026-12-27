@@ -1,9 +1,11 @@
 # Robot-zumo-2040-arduino-IDE
 Is zumo rp2040 supported in arduino IDE?
 
-Yes, the Pololu Zumo 2040 robot can be programmed using the Arduino IDE, though it requires a community-created board package and library rather than official Pololu Arduino support. [1, 2]
+Yes, the Pololu Zumo 2040 robot can be programmed using the Arduino IDE, though it requires a community-created board package and library rather than official Pololu Arduino support.
 
-Out of the box, Pololu designs and supports the Zumo 2040 primarily for MicroPython and C/C++ via the Raspberry Pi Pico SDK. However, because it runs on the Raspberry Pi RP2040 microcontroller, you can easily set it up in the Arduino IDE using third-party tools. [1, 2, 3]
+https://www.pololu.com/docs/0J87/all
+
+Out of the box, Pololu designs and supports the Zumo 2040 primarily for MicroPython and C/C++ via the Raspberry Pi Pico SDK. However, because it runs on the Raspberry Pi RP2040 microcontroller, you can easily set it up in the Arduino IDE using third-party tools.
 
 How to Set It Up in Arduino IDE
 
